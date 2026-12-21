@@ -1,1 +1,0 @@
-# atividadesPraticas.sql
